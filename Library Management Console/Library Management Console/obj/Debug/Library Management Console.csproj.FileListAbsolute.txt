@@ -1,0 +1,8 @@
+G:\C# Journey\OSTAD-ASP-Core-Batch9\Library Management Console\Library Management Console\obj\Debug\Library Management Console.csproj.AssemblyReference.cache
+G:\C# Journey\OSTAD-ASP-Core-Batch9\Library Management Console\Library Management Console\obj\Debug\Library Management Console.csproj.CoreCompileInputs.cache
+G:\C# Journey\OSTAD-ASP-Core-Batch9\Library Management Console\Library Management Console\bin\Debug\Library Management Console.exe.config
+G:\C# Journey\OSTAD-ASP-Core-Batch9\Library Management Console\Library Management Console\bin\Debug\Library Management Console.exe
+G:\C# Journey\OSTAD-ASP-Core-Batch9\Library Management Console\Library Management Console\bin\Debug\Library Management Console.pdb
+G:\C# Journey\OSTAD-ASP-Core-Batch9\Library Management Console\Library Management Console\obj\Debug\Library Management Console.exe
+G:\C# Journey\OSTAD-ASP-Core-Batch9\Library Management Console\Library Management Console\obj\Debug\Library Management Console.pdb
+G:\C# Journey\OSTAD-ASP-Core-Batch9\Library Management Console\Library Management Console\obj\Debug\Library Management Console.exe.config
